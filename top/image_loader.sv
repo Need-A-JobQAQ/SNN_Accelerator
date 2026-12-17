@@ -1,6 +1,8 @@
 // image_loader.v
 // 从外部BRAM IP核中读取图像像素数据，并存储到内部寄存器阵列中。
 // 采用流水线方式读取BRAM，并按指定顺序填充输出图像缓冲区。
+// P_WORDS_PER_LOAD为单次加载量，P_IMAGE_BRAM_DEPTH为物理深度。
+// 分步读取时在启动沿锁存i_bram_base_addr，解包地址减去该起点。
 // 假设BRAM的输出数据 i_bram_dout_raw [63:0] 的打包方式为：
 //   i_bram_dout_raw[63:56] 存储该8像素组中的第0个逻辑像素（光栅顺序最靠前）。
 //   i_bram_dout_raw[7:0]   存储该8像素组中的第7个逻辑像素（光栅顺序最靠后）。
@@ -20,11 +22,13 @@ module image_loader #(
 
     // --- 描述【外部图像】BRAM IP核的固定特性 ---
     parameter P_IMAGE_BRAM_DATA_WIDTH  = 64,  // 图像BRAM的数据输出端口位宽
-    parameter P_IMAGE_BRAM_DEPTH       = 98   // 图像BRAM的有效存储字数 (98个64位的字)
+    parameter P_IMAGE_BRAM_DEPTH       = 98,  // 外部BRAM的物理深度
+    parameter P_WORDS_PER_LOAD         = P_IMAGE_BRAM_DEPTH
 ) (
     input wire                                        clk,
     input wire                                        rst_n,
     input wire                                        i_load_image_start,     // 启动图像加载的脉冲信号
+    input wire [$clog2(P_IMAGE_BRAM_DEPTH)-1:0]         i_bram_base_addr,
     input wire [P_IMAGE_BRAM_DATA_WIDTH-1:0]          i_bram_dout_raw,        // 每一次从图像BRAM读出的数据
 
     output reg [($clog2(P_IMAGE_BRAM_DEPTH))-1:0]     o_bram_addr,            // 输出给图像BRAM的地址
@@ -39,7 +43,8 @@ module image_loader #(
     localparam PIXELS_PER_BRAM_WORD   = P_IMAGE_BRAM_DATA_WIDTH / P_PIXEL_INTENSITY_BITS; // 每BRAM字包含的像素数 (例如 64/8 = 8)
     localparam BRAM_ADDR_MAX_VAL      = P_IMAGE_BRAM_DEPTH - 1;                           // 图像BRAM的最大有效地址 (例如 98-1 = 97)
     localparam BRAM_READ_LATENCY      = 2;                                                // 图像BRAM的读取延迟周期数 (从发出ena/addr到douta有效)
-    localparam LP_BRAM_CTRL_WIDTH    = $clog2(P_IMAGE_BRAM_DEPTH + 1); // 计算BRAM地址总线和计数到P_IMAGE_BRAM_DEPTH个事件的计数器的位宽的位宽
+    localparam LP_BRAM_CTRL_WIDTH    = $clog2(P_WORDS_PER_LOAD + 1);
+    reg [$clog2(P_IMAGE_BRAM_DEPTH)-1:0] load_base_addr_reg;
 
     // 状态机状态定义
     localparam STATE_BITS_FSM       = 2;     // 状态编码所需的位数 (基于下面定义的4个状态)
@@ -55,7 +60,7 @@ module image_loader #(
     // 深度为 BRAM_READ_LATENCY 2级。
     // addr_pipeline_reg[0] 存储当前周期发出的地址，addr_pipeline_reg[1] 存储上一周期发出的地址。
     // valid_pipeline_reg[0] 存储当前周期发出的地址是否有效，valid_pipeline_reg[1] 存储上一周期发出的地址是否有效。
-    reg [LP_BRAM_CTRL_WIDTH-1:0] addr_pipeline_reg  [BRAM_READ_LATENCY-1:0]; 
+    reg [$clog2(P_IMAGE_BRAM_DEPTH)-1:0] addr_pipeline_reg  [BRAM_READ_LATENCY-1:0];
     reg                          valid_pipeline_reg [BRAM_READ_LATENCY-1:0];
 
     // ------------ 计数器 ------------
@@ -74,6 +79,7 @@ module image_loader #(
         integer k_init_loop; 
         if (!rst_n) begin // 复位逻辑
             current_state_reg          <= S_IDLE_FSM;
+            load_base_addr_reg         <= 0;
             o_bram_addr                <= {LP_BRAM_CTRL_WIDTH{1'b0}};
             issued_bram_word_count_reg <= {LP_BRAM_CTRL_WIDTH{1'b0}};
             written_bram_word_count_reg<= {LP_BRAM_CTRL_WIDTH{1'b0}};
@@ -94,7 +100,9 @@ module image_loader #(
 
             // 当从 S_IDLE_FSM 进入 S_LOADING_FSM 时，进行初始化操作
             if (current_state_reg == S_IDLE_FSM && next_state_reg == S_LOADING_FSM) begin
-                o_bram_addr                <= {LP_BRAM_CTRL_WIDTH{1'b0}};    // BRAM地址从0开始
+                // 单次整幅加载兼容原接口；分步加载时锁存本步起点。
+                load_base_addr_reg <= (P_WORDS_PER_LOAD == P_IMAGE_BRAM_DEPTH) ? 0 : i_bram_base_addr;
+                o_bram_addr <= (P_WORDS_PER_LOAD == P_IMAGE_BRAM_DEPTH) ? 0 : i_bram_base_addr;
                 issued_bram_word_count_reg <= {LP_BRAM_CTRL_WIDTH{1'b0}};    // 已发出BRAM字计数清零
                 written_bram_word_count_reg<= {LP_BRAM_CTRL_WIDTH{1'b0}};    // 已写入缓冲区的BRAM字计数清零
                 o_loading_busy             <= 1'b1;                          // 设置为加载忙状态
@@ -130,7 +138,7 @@ module image_loader #(
                 integer pix_in_word_local;         
                 integer target_buffer_idx_local;
                 // 此处 valid_pipeline_reg[BRAM_READ_LATENCY-1] 为高，表示当前周期的 i_bram_dout_raw 上的数据是有效的，并且它对应于 addr_pipeline_reg[BRAM_READ_LATENCY-1] 中存储的BRAM字地址。
-                base_pixel_global_idx_local = addr_pipeline_reg[BRAM_READ_LATENCY-1] * PIXELS_PER_BRAM_WORD;
+                base_pixel_global_idx_local = (addr_pipeline_reg[BRAM_READ_LATENCY-1] - load_base_addr_reg) * PIXELS_PER_BRAM_WORD;
                 // 循环解包并存储一个BRAM字中包含的所有像素 (8个)
                 for (pix_in_word_local = 0; pix_in_word_local < PIXELS_PER_BRAM_WORD; pix_in_word_local = pix_in_word_local + 1) begin
                     // 从i_bram_dout_raw中提取第pix_in_word_local个逻辑像素
@@ -175,7 +183,7 @@ module image_loader #(
                 end
             end
             S_LOADING_FSM: begin
-                if (issued_bram_word_count_reg < P_IMAGE_BRAM_DEPTH) begin // 如果还有BRAM字需要发出读取命令
+                if (issued_bram_word_count_reg < P_WORDS_PER_LOAD) begin
                     o_bram_ena     = 1'b1;              // 使能BRAM进行读取
                     next_state_reg = S_LOADING_FSM;     // 保持在加载状态
                 end else begin                          // 所有BRAM地址的读取命令均已发出
@@ -185,7 +193,7 @@ module image_loader #(
             end
             S_FLUSH_PIPE_FSM: begin
                 o_bram_ena = 1'b0; // 在冲刷状态，不再发起新的BRAM读取
-                if (written_bram_word_count_reg == P_IMAGE_BRAM_DEPTH) begin // 等待全数据处理完毕并写入缓冲区
+                if (written_bram_word_count_reg == P_WORDS_PER_LOAD) begin
                     next_state_reg = S_DONE_LOAD_FSM;
                 end else begin
                     next_state_reg = S_FLUSH_PIPE_FSM; // 继续冲刷

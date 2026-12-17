@@ -1,0 +1,6 @@
+{
+  "source": "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\verification\\ncars_onoff\\ncars_onoff_generate.py",
+  "source_sha256": "9f325903ea7184c1220422a99b921126c046f63b017c08b95ef97781abb84c2c",
+  "golden_rtl": "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_driven_conv_pe_onoff_4ch.sv",
+  "golden_rtl_sha256": "93316b8ff7ebee840de4bfe3faa745416ca70ddb6839d8d8e38290265f628e3d"
+}

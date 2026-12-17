@@ -1,0 +1,293 @@
+{
+  "date": "2026-11-10",
+  "logical_ram_banks": 8,
+  "shared_scanners": 1,
+  "topology_source": "archived_elaboration",
+  "pool_data_bits": 1664,
+  "pool_presence_bits": 64,
+  "pool_touched_bits": 16,
+  "current_data_bits": 53248,
+  "current_valid_bits": 2048,
+  "tests": [
+    {
+      "test": "chain_vectors\\cancel\\fast_stall_result.json",
+      "summary": {
+        "chain_frames": 99,
+        "serial": 0,
+        "forced_stalls": 1,
+        "cycles": 152505,
+        "conv_cycles": 151783,
+        "writes": 35926,
+        "input_stalls": 29262,
+        "output_stalls": 26504,
+        "zero_reads": 65450,
+        "negative_reads": 5569
+      },
+      "archived_sources": [
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\ncars_conv_maxpool_current_before_modular.sv.txt",
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\event_driven_conv_pe_onoff_4ch.sv",
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\ncars_stage2_chain_tb_before_modular.sv.txt"
+      ]
+    },
+    {
+      "test": "chain_vectors\\cancel\\serial_stall_result.json",
+      "summary": {
+        "chain_frames": 99,
+        "serial": 1,
+        "forced_stalls": 1,
+        "cycles": 558057,
+        "conv_cycles": 557736,
+        "writes": 35926,
+        "input_stalls": 84227,
+        "output_stalls": 81360,
+        "zero_reads": 65450,
+        "negative_reads": 5569
+      },
+      "archived_sources": [
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\ncars_conv_maxpool_current_before_modular.sv.txt",
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\event_driven_conv_pe_onoff_4ch.sv",
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\ncars_stage2_chain_tb_before_modular.sv.txt"
+      ]
+    },
+    {
+      "test": "chain_vectors\\limits\\fast_stall_result.json",
+      "summary": {
+        "chain_frames": 99,
+        "serial": 0,
+        "forced_stalls": 1,
+        "cycles": 154935,
+        "conv_cycles": 153829,
+        "writes": 46196,
+        "input_stalls": 31295,
+        "output_stalls": 29188,
+        "zero_reads": 55180,
+        "negative_reads": 15358
+      },
+      "archived_sources": [
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\ncars_conv_maxpool_current_before_modular.sv.txt",
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\event_driven_conv_pe_onoff_4ch.sv",
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\ncars_stage2_chain_tb_before_modular.sv.txt"
+      ]
+    },
+    {
+      "test": "chain_vectors\\limits\\serial_stall_result.json",
+      "summary": {
+        "chain_frames": 99,
+        "serial": 1,
+        "forced_stalls": 1,
+        "cycles": 581697,
+        "conv_cycles": 581332,
+        "writes": 46196,
+        "input_stalls": 107826,
+        "output_stalls": 109531,
+        "zero_reads": 55180,
+        "negative_reads": 15358
+      },
+      "archived_sources": [
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\ncars_conv_maxpool_current_before_modular.sv.txt",
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\event_driven_conv_pe_onoff_4ch.sv",
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\ncars_stage2_chain_tb_before_modular.sv.txt"
+      ]
+    },
+    {
+      "test": "chain_vectors\\synthetic\\fast_stall_result.json",
+      "summary": {
+        "chain_frames": 99,
+        "serial": 0,
+        "forced_stalls": 1,
+        "cycles": 153499,
+        "conv_cycles": 153092,
+        "writes": 43454,
+        "input_stalls": 30564,
+        "output_stalls": 27668,
+        "zero_reads": 57922,
+        "negative_reads": 41765
+      },
+      "archived_sources": [
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\ncars_conv_maxpool_current_before_modular.sv.txt",
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\event_driven_conv_pe_onoff_4ch.sv",
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\ncars_stage2_chain_tb_before_modular.sv.txt"
+      ]
+    },
+    {
+      "test": "chain_vectors\\synthetic\\serial_stall_result.json",
+      "summary": {
+        "chain_frames": 99,
+        "serial": 1,
+        "forced_stalls": 1,
+        "cycles": 578936,
+        "conv_cycles": 578571,
+        "writes": 43454,
+        "input_stalls": 105062,
+        "output_stalls": 106760,
+        "zero_reads": 57922,
+        "negative_reads": 41765
+      },
+      "archived_sources": [
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\ncars_conv_maxpool_current_before_modular.sv.txt",
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\event_driven_conv_pe_onoff_4ch.sv",
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\ncars_stage2_chain_tb_before_modular.sv.txt"
+      ]
+    },
+    {
+      "test": "chain_vectors\\trained\\fast_free_result.json",
+      "summary": {
+        "chain_frames": 99,
+        "serial": 0,
+        "forced_stalls": 0,
+        "cycles": 126350,
+        "conv_cycles": 126004,
+        "writes": 47620,
+        "input_stalls": 3470,
+        "output_stalls": 0,
+        "zero_reads": 53756,
+        "negative_reads": 10702
+      },
+      "archived_sources": [
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\ncars_conv_maxpool_current_before_modular.sv.txt",
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\event_driven_conv_pe_onoff_4ch.sv",
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\ncars_stage2_chain_tb_before_modular.sv.txt"
+      ]
+    },
+    {
+      "test": "chain_vectors\\trained\\fast_modular_free_result.json",
+      "summary": {
+        "chain_frames": 99,
+        "serial": 0,
+        "forced_stalls": 0,
+        "cycles": 126350,
+        "conv_cycles": 126004,
+        "writes": 47620,
+        "input_stalls": 3470,
+        "output_stalls": 0,
+        "zero_reads": 53756,
+        "negative_reads": 10702
+      },
+      "archived_sources": []
+    },
+    {
+      "test": "chain_vectors\\trained\\fast_stall_result.json",
+      "summary": {
+        "chain_frames": 99,
+        "serial": 0,
+        "forced_stalls": 1,
+        "cycles": 154935,
+        "conv_cycles": 153829,
+        "writes": 47620,
+        "input_stalls": 31295,
+        "output_stalls": 29188,
+        "zero_reads": 53756,
+        "negative_reads": 10702
+      },
+      "archived_sources": [
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\ncars_conv_maxpool_current_before_modular.sv.txt",
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\event_driven_conv_pe_onoff_4ch.sv",
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\ncars_stage2_chain_tb_before_modular.sv.txt"
+      ]
+    },
+    {
+      "test": "chain_vectors\\trained\\serial_free_result.json",
+      "summary": {
+        "chain_frames": 99,
+        "serial": 1,
+        "forced_stalls": 0,
+        "cycles": 485804,
+        "conv_cycles": 485507,
+        "writes": 47620,
+        "input_stalls": 11998,
+        "output_stalls": 0,
+        "zero_reads": 53756,
+        "negative_reads": 10702
+      },
+      "archived_sources": [
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\ncars_conv_maxpool_current_before_modular.sv.txt",
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\event_driven_conv_pe_onoff_4ch.sv",
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\ncars_stage2_chain_tb_before_modular.sv.txt"
+      ]
+    },
+    {
+      "test": "chain_vectors\\trained\\serial_modular_free_result.json",
+      "summary": {
+        "chain_frames": 99,
+        "serial": 1,
+        "forced_stalls": 0,
+        "cycles": 485804,
+        "conv_cycles": 485507,
+        "writes": 47620,
+        "input_stalls": 11998,
+        "output_stalls": 0,
+        "zero_reads": 53756,
+        "negative_reads": 10702
+      },
+      "archived_sources": []
+    },
+    {
+      "test": "chain_vectors\\trained\\serial_stall_result.json",
+      "summary": {
+        "chain_frames": 99,
+        "serial": 1,
+        "forced_stalls": 1,
+        "cycles": 581697,
+        "conv_cycles": 581332,
+        "writes": 47620,
+        "input_stalls": 107826,
+        "output_stalls": 109531,
+        "zero_reads": 53756,
+        "negative_reads": 10702
+      },
+      "archived_sources": [
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\ncars_conv_maxpool_current_before_modular.sv.txt",
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\event_driven_conv_pe_onoff_4ch.sv",
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\ncars_stage2_chain_tb_before_modular.sv.txt"
+      ]
+    },
+    {
+      "test": "pool_vectors\\pool_result.json",
+      "summary": {
+        "pool_frames": 40,
+        "flush_frames": 1,
+        "writes": 14510,
+        "output_stalls": 13083,
+        "input_stalls": 16873,
+        "zero_reads": 27474,
+        "negative_reads": 453
+      },
+      "archived_sources": [
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\ncars_conv_maxpool_current_before_modular.sv.txt",
+        "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\event_driven_conv_pe_onoff_4ch.sv"
+      ]
+    }
+  ],
+  "original_regression": [
+    {
+      "mode": "cancel",
+      "cases": 99,
+      "channels": 4,
+      "fast_cycles": 122543,
+      "serial_cycles": 473509
+    },
+    {
+      "mode": "limits",
+      "cases": 99,
+      "channels": 4,
+      "fast_cycles": 122543,
+      "serial_cycles": 473509
+    },
+    {
+      "mode": "synthetic",
+      "cases": 99,
+      "channels": 4,
+      "fast_cycles": 122543,
+      "serial_cycles": 473509
+    },
+    {
+      "mode": "trained",
+      "cases": 99,
+      "channels": 4,
+      "fast_cycles": 122543,
+      "serial_cycles": 473509
+    }
+  ],
+  "vivado_synthesis_performed": false,
+  "lif_fc_modified": false
+}

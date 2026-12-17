@@ -1,0 +1,16 @@
+{
+  "test": "legacy_lif",
+  "engine": "modelsim",
+  "passed": true,
+  "source_sha256": {
+    "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\tb\\GPT\\GPT_conv_lif_sparse_multicore_tb.v": "7ff7febb4aca10f21478b30c893216144fcc9ce5cb27d1f85495820e6bf93fdb",
+    "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\conv_lif_layer_sparse.v": "d9a8eb63ec344ca6b2fea42a290f1521c7f002f89b124bd3ae01106a8279af82",
+    "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\conv_lif_sparse_multicore.v": "4c6be3ae4f324c0cf05cb4530b4dd14379723045ba394c0740558f88c6c72655",
+    "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\conv_lif_sparse_core.v": "79279da09e35a441b8f9832a1b534a719db3313fe44690d385fbe6e24f01e20d",
+    "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\simple_dual_port_ram.v": "4f244adefb6e97008c5af76f03ad9ebc7bdc3488718598dd23c17e738cf59e09",
+    "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\bitmap_to_addr_stream.v": "0bea29876e3127c7170bfcd64d06e4fcaadb694031d5bdb4d12e59ea3a7fd10c",
+    "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\current_bank_2way_arbiter.v": "619077e9f99a12abd2314ad6f541d13c4ec49b08505525d2f5c766d42d78542a",
+    "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\aer_event_fifo.v": "d7606fdb17ca13ce0de27899b200186af74c93c577bf3ece73078d590f6c91fb",
+    "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\aer_event_arbiter.v": "f14a9002a38bd9ea331fb3635389b53bf032afb432d97fd65d363379a21e6bd4"
+  }
+}

@@ -1,0 +1,1 @@
+localparam NSAMPLES=12;

@@ -12,12 +12,20 @@ module conv_lif_sparse_multicore #(
     parameter P_SKIP_THRESHOLD_SHIFT        = 5,
     parameter P_CORE_EVENT_FIFO_DEPTH       = 512,
     parameter P_CORE_FIFO_COUNT_WIDTH       = $clog2(P_CORE_EVENT_FIFO_DEPTH + 1),
-    parameter P_ARB_POLICY                  = 1
+    parameter P_ARB_POLICY                  = 1,
+    parameter P_CURRENT_CHANNELS            = 2,
+    parameter signed [P_NEURON_VALUE_TOTAL_BITS-1:0] P_V_THRESHOLD_FIXED = (1 << P_NEURON_VALUE_FRAC_BITS)
 ) (
     // 基础控制信号
     input  wire                                                       clk,
     input  wire                                                       rst_n,
     input  wire                                                       i_enable_layer,
+    // 四通道模式下每个core直连一个Current Bank；旧两通道模式忽略这些端口。
+    input wire [4*P_NEURON_VALUE_TOTAL_BITS-1:0] i_current_4ch_data,
+    input wire [3:0] i_current_4ch_valid,
+    output wire [3:0] o_current_4ch_en,
+    output wire [31:0] o_current_4ch_addr,
+    input wire i_event_ready,
 
     // 本时间步输入与稀疏调度信息
     input  wire [P_NUM_INPUT_PIXELS-1:0]                              i_input_spike_vector,
@@ -142,6 +150,7 @@ module conv_lif_sparse_multicore #(
                 .P_NEURON_VALUE_TOTAL_BITS  (P_NEURON_VALUE_TOTAL_BITS),
                 .P_NEURON_VALUE_FRAC_BITS   (P_NEURON_VALUE_FRAC_BITS),
                 .P_SKIP_THRESHOLD_SHIFT      (P_SKIP_THRESHOLD_SHIFT),
+                .P_V_THRESHOLD_FIXED         (P_V_THRESHOLD_FIXED),
                 .P_USE_CURRENT_RAM_INPUT    (1)
             ) u_sparse_core (
                 .clk                    (clk),
@@ -195,6 +204,21 @@ module conv_lif_sparse_multicore #(
      * core2/core3 对应通道1的 784 个卷积电流。
      * 每个 bank 一拍最多服务一个 core，请求被 grant 后 core 才继续推进。
      */
+    generate if(P_CURRENT_CHANNELS==4) begin : g_direct_current
+        for(genvar channel=0;channel<4;channel=channel+1) begin : g_channel
+            assign o_current_4ch_en[channel]=core_current_rd_req_w[channel];
+            assign o_current_4ch_addr[(3-channel)*8+:8]=core_current_rd_addr_w[channel][7:0];
+            assign core_current_rd_ready_w[channel]=1'b1;
+            assign core_current_rd_valid_w[channel]=i_current_4ch_valid[channel];
+            assign core_current_rd_data_w[channel]=i_current_4ch_data[(3-channel)*P_NEURON_VALUE_TOTAL_BITS+:P_NEURON_VALUE_TOTAL_BITS];
+        end
+        assign o_current_ch0_rd_en=1'b0;
+        assign o_current_ch1_rd_en=1'b0;
+        assign o_current_ch0_rd_addr=0;
+        assign o_current_ch1_rd_addr=0;
+    end else begin : g_legacy_current
+    assign o_current_4ch_en=0;
+    assign o_current_4ch_addr=0;
     current_bank_2way_arbiter #(
         .P_ADDR_WIDTH (LP_BANK_ADDR_WIDTH),
         .P_DATA_WIDTH (P_NEURON_VALUE_TOTAL_BITS)
@@ -241,6 +265,8 @@ module conv_lif_sparse_multicore #(
         .i_ram_rd_data      (i_current_ch1_rd_data)
     );
 
+    end endgenerate
+
     aer_event_arbiter #(
         .P_NUM_PORTS     (P_NUM_CORES),
         .P_ADDR_WIDTH    (LP_ADDR_WIDTH),
@@ -256,7 +282,7 @@ module conv_lif_sparse_multicore #(
         .o_event_ready   (arbiter_ready_w),
         .o_event_valid   (o_event_valid),
         .o_event_addr    (o_event_addr),
-        .i_event_ready   (1'b1)
+        .i_event_ready   (P_CURRENT_CHANNELS==4 ? i_event_ready : 1'b1)
     );
 
     /*

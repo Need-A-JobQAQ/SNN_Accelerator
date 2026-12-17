@@ -1,0 +1,727 @@
+{
+  "summary": {
+    "chain_frames": 99,
+    "serial": 1,
+    "forced_stalls": 0,
+    "cycles": 485804,
+    "conv_cycles": 485507,
+    "writes": 47620,
+    "input_stalls": 11998,
+    "output_stalls": 0,
+    "zero_reads": 53756,
+    "negative_reads": 10702
+  },
+  "frames": [
+    {
+      "id": 0,
+      "cycles": 8,
+      "conv_cycles": 5,
+      "conv_packets": 0,
+      "writes": 0
+    },
+    {
+      "id": 1,
+      "cycles": 1403,
+      "conv_cycles": 1400,
+      "conv_packets": 1024,
+      "writes": 4
+    },
+    {
+      "id": 2,
+      "cycles": 136,
+      "conv_cycles": 133,
+      "conv_packets": 64,
+      "writes": 4
+    },
+    {
+      "id": 3,
+      "cycles": 750,
+      "conv_cycles": 747,
+      "conv_packets": 544,
+      "writes": 12
+    },
+    {
+      "id": 4,
+      "cycles": 1418,
+      "conv_cycles": 1415,
+      "conv_packets": 1024,
+      "writes": 16
+    },
+    {
+      "id": 5,
+      "cycles": 1120,
+      "conv_cycles": 1117,
+      "conv_packets": 800,
+      "writes": 23
+    },
+    {
+      "id": 6,
+      "cycles": 1121,
+      "conv_cycles": 1118,
+      "conv_packets": 832,
+      "writes": 23
+    },
+    {
+      "id": 7,
+      "cycles": 1225,
+      "conv_cycles": 1222,
+      "conv_packets": 896,
+      "writes": 25
+    },
+    {
+      "id": 8,
+      "cycles": 460,
+      "conv_cycles": 457,
+      "conv_packets": 320,
+      "writes": 14
+    },
+    {
+      "id": 9,
+      "cycles": 1375,
+      "conv_cycles": 1372,
+      "conv_packets": 1024,
+      "writes": 25
+    },
+    {
+      "id": 10,
+      "cycles": 845,
+      "conv_cycles": 842,
+      "conv_packets": 576,
+      "writes": 21
+    },
+    {
+      "id": 11,
+      "cycles": 13371,
+      "conv_cycles": 13368,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 12,
+      "cycles": 13371,
+      "conv_cycles": 13368,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 13,
+      "cycles": 13371,
+      "conv_cycles": 13368,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 14,
+      "cycles": 13371,
+      "conv_cycles": 13368,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 15,
+      "cycles": 460,
+      "conv_cycles": 457,
+      "conv_packets": 320,
+      "writes": 13
+    },
+    {
+      "id": 16,
+      "cycles": 1544,
+      "conv_cycles": 1541,
+      "conv_packets": 960,
+      "writes": 244
+    },
+    {
+      "id": 17,
+      "cycles": 2537,
+      "conv_cycles": 2534,
+      "conv_packets": 1024,
+      "writes": 729
+    },
+    {
+      "id": 18,
+      "cycles": 6069,
+      "conv_cycles": 6066,
+      "conv_packets": 1024,
+      "writes": 1015
+    },
+    {
+      "id": 19,
+      "cycles": 10607,
+      "conv_cycles": 10604,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 20,
+      "cycles": 13249,
+      "conv_cycles": 13246,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 21,
+      "cycles": 13371,
+      "conv_cycles": 13368,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 22,
+      "cycles": 8,
+      "conv_cycles": 5,
+      "conv_packets": 0,
+      "writes": 0
+    },
+    {
+      "id": 23,
+      "cycles": 1362,
+      "conv_cycles": 1359,
+      "conv_packets": 1024,
+      "writes": 20
+    },
+    {
+      "id": 24,
+      "cycles": 1608,
+      "conv_cycles": 1605,
+      "conv_packets": 1024,
+      "writes": 237
+    },
+    {
+      "id": 25,
+      "cycles": 2722,
+      "conv_cycles": 2719,
+      "conv_packets": 1024,
+      "writes": 761
+    },
+    {
+      "id": 26,
+      "cycles": 5718,
+      "conv_cycles": 5715,
+      "conv_packets": 1024,
+      "writes": 1014
+    },
+    {
+      "id": 27,
+      "cycles": 10387,
+      "conv_cycles": 10384,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 28,
+      "cycles": 13215,
+      "conv_cycles": 13212,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 29,
+      "cycles": 13371,
+      "conv_cycles": 13368,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 30,
+      "cycles": 8,
+      "conv_cycles": 5,
+      "conv_packets": 0,
+      "writes": 0
+    },
+    {
+      "id": 31,
+      "cycles": 8,
+      "conv_cycles": 5,
+      "conv_packets": 0,
+      "writes": 0
+    },
+    {
+      "id": 32,
+      "cycles": 1538,
+      "conv_cycles": 1535,
+      "conv_packets": 1024,
+      "writes": 171
+    },
+    {
+      "id": 33,
+      "cycles": 2552,
+      "conv_cycles": 2549,
+      "conv_packets": 1024,
+      "writes": 704
+    },
+    {
+      "id": 34,
+      "cycles": 6026,
+      "conv_cycles": 6023,
+      "conv_packets": 1024,
+      "writes": 1017
+    },
+    {
+      "id": 35,
+      "cycles": 10471,
+      "conv_cycles": 10468,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 36,
+      "cycles": 13250,
+      "conv_cycles": 13247,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 37,
+      "cycles": 13371,
+      "conv_cycles": 13368,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 38,
+      "cycles": 8,
+      "conv_cycles": 5,
+      "conv_packets": 0,
+      "writes": 0
+    },
+    {
+      "id": 39,
+      "cycles": 750,
+      "conv_cycles": 747,
+      "conv_packets": 544,
+      "writes": 14
+    },
+    {
+      "id": 40,
+      "cycles": 1496,
+      "conv_cycles": 1493,
+      "conv_packets": 1024,
+      "writes": 143
+    },
+    {
+      "id": 41,
+      "cycles": 2794,
+      "conv_cycles": 2791,
+      "conv_packets": 1024,
+      "writes": 736
+    },
+    {
+      "id": 42,
+      "cycles": 5385,
+      "conv_cycles": 5382,
+      "conv_packets": 1024,
+      "writes": 1001
+    },
+    {
+      "id": 43,
+      "cycles": 10346,
+      "conv_cycles": 10343,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 44,
+      "cycles": 13250,
+      "conv_cycles": 13247,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 45,
+      "cycles": 13371,
+      "conv_cycles": 13368,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 46,
+      "cycles": 8,
+      "conv_cycles": 5,
+      "conv_packets": 0,
+      "writes": 0
+    },
+    {
+      "id": 47,
+      "cycles": 912,
+      "conv_cycles": 909,
+      "conv_packets": 672,
+      "writes": 14
+    },
+    {
+      "id": 48,
+      "cycles": 1562,
+      "conv_cycles": 1559,
+      "conv_packets": 992,
+      "writes": 236
+    },
+    {
+      "id": 49,
+      "cycles": 2571,
+      "conv_cycles": 2568,
+      "conv_packets": 1024,
+      "writes": 702
+    },
+    {
+      "id": 50,
+      "cycles": 5948,
+      "conv_cycles": 5945,
+      "conv_packets": 1024,
+      "writes": 1011
+    },
+    {
+      "id": 51,
+      "cycles": 10145,
+      "conv_cycles": 10142,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 52,
+      "cycles": 13250,
+      "conv_cycles": 13247,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 53,
+      "cycles": 13371,
+      "conv_cycles": 13368,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 54,
+      "cycles": 8,
+      "conv_cycles": 5,
+      "conv_packets": 0,
+      "writes": 0
+    },
+    {
+      "id": 55,
+      "cycles": 8,
+      "conv_cycles": 5,
+      "conv_packets": 0,
+      "writes": 0
+    },
+    {
+      "id": 56,
+      "cycles": 1628,
+      "conv_cycles": 1625,
+      "conv_packets": 1024,
+      "writes": 233
+    },
+    {
+      "id": 57,
+      "cycles": 2624,
+      "conv_cycles": 2621,
+      "conv_packets": 1024,
+      "writes": 743
+    },
+    {
+      "id": 58,
+      "cycles": 5775,
+      "conv_cycles": 5772,
+      "conv_packets": 1024,
+      "writes": 1002
+    },
+    {
+      "id": 59,
+      "cycles": 10557,
+      "conv_cycles": 10554,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 60,
+      "cycles": 13217,
+      "conv_cycles": 13214,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 61,
+      "cycles": 13371,
+      "conv_cycles": 13368,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 62,
+      "cycles": 8,
+      "conv_cycles": 5,
+      "conv_packets": 0,
+      "writes": 0
+    },
+    {
+      "id": 63,
+      "cycles": 1375,
+      "conv_cycles": 1372,
+      "conv_packets": 1024,
+      "writes": 35
+    },
+    {
+      "id": 64,
+      "cycles": 1452,
+      "conv_cycles": 1449,
+      "conv_packets": 1024,
+      "writes": 134
+    },
+    {
+      "id": 65,
+      "cycles": 2719,
+      "conv_cycles": 2716,
+      "conv_packets": 1024,
+      "writes": 731
+    },
+    {
+      "id": 66,
+      "cycles": 5768,
+      "conv_cycles": 5765,
+      "conv_packets": 1024,
+      "writes": 1008
+    },
+    {
+      "id": 67,
+      "cycles": 10483,
+      "conv_cycles": 10480,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 68,
+      "cycles": 13227,
+      "conv_cycles": 13224,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 69,
+      "cycles": 13371,
+      "conv_cycles": 13368,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 70,
+      "cycles": 8,
+      "conv_cycles": 5,
+      "conv_packets": 0,
+      "writes": 0
+    },
+    {
+      "id": 71,
+      "cycles": 1199,
+      "conv_cycles": 1196,
+      "conv_packets": 896,
+      "writes": 27
+    },
+    {
+      "id": 72,
+      "cycles": 1668,
+      "conv_cycles": 1665,
+      "conv_packets": 1024,
+      "writes": 273
+    },
+    {
+      "id": 73,
+      "cycles": 2760,
+      "conv_cycles": 2757,
+      "conv_packets": 1024,
+      "writes": 759
+    },
+    {
+      "id": 74,
+      "cycles": 5964,
+      "conv_cycles": 5961,
+      "conv_packets": 1024,
+      "writes": 1013
+    },
+    {
+      "id": 75,
+      "cycles": 10224,
+      "conv_cycles": 10221,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 76,
+      "cycles": 13205,
+      "conv_cycles": 13202,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 77,
+      "cycles": 13371,
+      "conv_cycles": 13368,
+      "conv_packets": 1024,
+      "writes": 1024
+    },
+    {
+      "id": 78,
+      "cycles": 8,
+      "conv_cycles": 5,
+      "conv_packets": 0,
+      "writes": 0
+    },
+    {
+      "id": 79,
+      "cycles": 2294,
+      "conv_cycles": 2291,
+      "conv_packets": 1024,
+      "writes": 199
+    },
+    {
+      "id": 80,
+      "cycles": 2291,
+      "conv_cycles": 2288,
+      "conv_packets": 1024,
+      "writes": 188
+    },
+    {
+      "id": 81,
+      "cycles": 2173,
+      "conv_cycles": 2170,
+      "conv_packets": 1024,
+      "writes": 200
+    },
+    {
+      "id": 82,
+      "cycles": 2268,
+      "conv_cycles": 2265,
+      "conv_packets": 1024,
+      "writes": 216
+    },
+    {
+      "id": 83,
+      "cycles": 2430,
+      "conv_cycles": 2427,
+      "conv_packets": 1024,
+      "writes": 201
+    },
+    {
+      "id": 84,
+      "cycles": 2426,
+      "conv_cycles": 2423,
+      "conv_packets": 1024,
+      "writes": 202
+    },
+    {
+      "id": 85,
+      "cycles": 2451,
+      "conv_cycles": 2448,
+      "conv_packets": 1024,
+      "writes": 218
+    },
+    {
+      "id": 86,
+      "cycles": 2488,
+      "conv_cycles": 2485,
+      "conv_packets": 1024,
+      "writes": 227
+    },
+    {
+      "id": 87,
+      "cycles": 2488,
+      "conv_cycles": 2485,
+      "conv_packets": 1024,
+      "writes": 234
+    },
+    {
+      "id": 88,
+      "cycles": 2370,
+      "conv_cycles": 2367,
+      "conv_packets": 1024,
+      "writes": 219
+    },
+    {
+      "id": 89,
+      "cycles": 1590,
+      "conv_cycles": 1587,
+      "conv_packets": 992,
+      "writes": 103
+    },
+    {
+      "id": 90,
+      "cycles": 1589,
+      "conv_cycles": 1586,
+      "conv_packets": 992,
+      "writes": 94
+    },
+    {
+      "id": 91,
+      "cycles": 1612,
+      "conv_cycles": 1609,
+      "conv_packets": 992,
+      "writes": 94
+    },
+    {
+      "id": 92,
+      "cycles": 1566,
+      "conv_cycles": 1563,
+      "conv_packets": 992,
+      "writes": 91
+    },
+    {
+      "id": 93,
+      "cycles": 1589,
+      "conv_cycles": 1586,
+      "conv_packets": 992,
+      "writes": 98
+    },
+    {
+      "id": 94,
+      "cycles": 1645,
+      "conv_cycles": 1642,
+      "conv_packets": 992,
+      "writes": 84
+    },
+    {
+      "id": 95,
+      "cycles": 1598,
+      "conv_cycles": 1595,
+      "conv_packets": 992,
+      "writes": 91
+    },
+    {
+      "id": 96,
+      "cycles": 1600,
+      "conv_cycles": 1597,
+      "conv_packets": 992,
+      "writes": 89
+    },
+    {
+      "id": 97,
+      "cycles": 1670,
+      "conv_cycles": 1667,
+      "conv_packets": 992,
+      "writes": 96
+    },
+    {
+      "id": 98,
+      "cycles": 1704,
+      "conv_cycles": 1701,
+      "conv_packets": 992,
+      "writes": 97
+    }
+  ],
+  "source_sha256": {
+    "ncars_conv_maxpool_current.sv": "0c4aed53490a86ade30e36f0959070ee11b01d3327e3b1a2d302f26205e34ca2",
+    "event_driven_conv_pe_onoff_4ch.sv": "93316b8ff7ebee840de4bfe3faa745416ca70ddb6839d8d8e38290265f628e3d",
+    "event_driven_conv_pe_onoff_4ch_9cycle.sv": "f47b6a3df06c47b34a200df57f39bcd1c181f6695cc25e1f3da45a24872c413e",
+    "sparse_signed_maxpool2x2_4ch.sv": "f9b13ae2871023e9cafb3094631ead900fde46a9f09cfb9fe4c955819ebd5692",
+    "conv_current_pingpong_buffer_4ch.sv": "234e8f0dc87426840bf11cd7eb9a3373e16f597765704de57c2418a7c3816e97",
+    "simple_dual_port_ram.v": "4f244adefb6e97008c5af76f03ad9ebc7bdc3488718598dd23c17e738cf59e09",
+    "spike_event_scanner.v": "25ccc415ef2ea40f4e86b8a0901b31e6bb9170efa860c5f774df6f4cec62a8a1",
+    "bitmap_to_addr_stream.v": "0bea29876e3127c7170bfcd64d06e4fcaadb694031d5bdb4d12e59ea3a7fd10c",
+    "ncars_stage2_chain_tb.sv": "2bbe331816dffdc6124f448b27fce9cae3e11453c3cc26b9bc366f9be6f8b784",
+    "check_bank_tasks.vh": "4cff4669e7dd9eca084e09ce178aa76ef1b4e7a48b0ef7a04db9b1e5e16adb3d"
+  },
+  "vector_sha256": {
+    "golden_conv.mem": "a4db03e2ee401dd59966c3d2963fbca3db1caa993aa0b6f5a421653e1316d6a2",
+    "golden_pool.mem": "310f03ed3e1a3c469710e742aadc6100bb32142cd68bdb6d891ffefebfe26131",
+    "input_off.mem": "7c728bba5644702244b247f870d3a3d7bdb034fa27221daea9a3e2eaccc0922f",
+    "input_on.mem": "b9abf5524af077b63fbb56b96a6171c6206ecf94a4e321b5981aaa0c56267abc"
+  }
+}

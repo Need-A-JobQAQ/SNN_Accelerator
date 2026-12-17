@@ -1,0 +1,113 @@
+{
+  "checkpoint": "D:\\Desktop\\python\\DSEC\\experiments\\ncars_single_conv_maxpool4\\runs\\seed2026\\checkpoint_epoch80.pth",
+  "checkpoint_sha256": "558d2bf9f11728dbc0be8579891cc11b4993883a508c0473af9591595e0415a6",
+  "epoch": 80,
+  "seed": 2026,
+  "samples": [
+    "zero",
+    "dense_0",
+    "dense_1",
+    "dense_both",
+    "random_sparse",
+    "decay_only_after_t0",
+    "validation_0",
+    "validation_13",
+    "validation_28",
+    "validation_36",
+    "official_test_0",
+    "official_test_1"
+  ],
+  "steps": 10,
+  "predictions": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+  ],
+  "counts": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      0,
+      9
+    ]
+  ],
+  "fc_shape": [
+    2,
+    1024
+  ],
+  "weight_format": "signed16, 12 fractional bits; round-to-even then saturation",
+  "state_format": "signed26, 12 fractional bits; two's complement wrapping ALU; arithmetic shift floors",
+  "active_rule": "update=current_nonzero | active; next_active=!spike && abs(v)>=128; inactive v held",
+  "fc_rom": "2 banks x 256 words x 64 bits; reversed global AER index; lane0 highest16bits",
+  "thresholds": {
+    "hidden": 1024,
+    "output": 4096,
+    "skip": 128
+  },
+  "state_min": -103732,
+  "state_max": 3938,
+  "fc_min": -104723,
+  "fc_max": 164750,
+  "fc_cases": 137,
+  "skip_effect": {
+    "hidden_spike_differences": 0,
+    "hidden_membrane_differences": 1026,
+    "output_spike_differences": 0,
+    "prediction_differences": 0,
+    "scope": "only these 12 samples; fixed-point with/without skip, not full-dataset accuracy"
+  },
+  "fc_weight_min": -9579,
+  "fc_weight_max": 7725,
+  "saturated_fc_weights": 0
+}

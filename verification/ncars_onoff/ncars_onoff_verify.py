@@ -11,8 +11,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 TOOLS = Path(r"D:\Me\study\CPU\my_risc-v\iverilog\iverilog\iverilog\bin")
-SOURCES = ["GPT_event_driven_conv_pe_onoff_tb.sv", "../../top/event_driven_conv_pe_onoff.v",
-           "../../top/event_driven_conv_pe_onoff_9cycle.v", "ncars_onoff_verification/event_driven_conv_pe_reference32.v",
+SOURCES = ["GPT_event_driven_conv_pe_onoff_tb.sv", "../../top/event_conv_modular/verification/reference/event_driven_conv_pe_onoff.v",
+           "../../top/event_conv_modular/verification/reference/event_driven_conv_pe_onoff_9cycle.v", "ncars_onoff_verification/event_driven_conv_pe_reference32.v",
            "../../top/spike_event_scanner.v", "../../top/bitmap_to_addr_stream.v"]
 
 

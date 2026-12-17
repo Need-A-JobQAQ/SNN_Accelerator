@@ -1,0 +1,629 @@
+{
+  "name": "equivalence_0",
+  "simulator": "ModelSim 10.1d",
+  "summary": {
+    "cases": 99,
+    "profile": 0,
+    "cycles": 122543,
+    "packets": 46019,
+    "checked_cycles": 122642,
+    "stalls": 0,
+    "scan_accepts": 31557,
+    "retire_steps": 49239,
+    "done_while_stalled": 0,
+    "before_steps": 15518,
+    "after_steps": 61052
+  },
+  "frames": [
+    {
+      "id": 0,
+      "cycles": 5,
+      "packets": 0,
+      "events": 0
+    },
+    {
+      "id": 1,
+      "cycles": 143,
+      "packets": 4,
+      "events": 1
+    },
+    {
+      "id": 2,
+      "cycles": 50,
+      "packets": 4,
+      "events": 1
+    },
+    {
+      "id": 3,
+      "cycles": 97,
+      "packets": 9,
+      "events": 1
+    },
+    {
+      "id": 4,
+      "cycles": 156,
+      "packets": 16,
+      "events": 4
+    },
+    {
+      "id": 5,
+      "cycles": 138,
+      "packets": 18,
+      "events": 4
+    },
+    {
+      "id": 6,
+      "cycles": 135,
+      "packets": 18,
+      "events": 2
+    },
+    {
+      "id": 7,
+      "cycles": 144,
+      "packets": 21,
+      "events": 3
+    },
+    {
+      "id": 8,
+      "cycles": 73,
+      "packets": 9,
+      "events": 1
+    },
+    {
+      "id": 9,
+      "cycles": 154,
+      "packets": 18,
+      "events": 2
+    },
+    {
+      "id": 10,
+      "cycles": 124,
+      "packets": 20,
+      "events": 6
+    },
+    {
+      "id": 11,
+      "cycles": 3145,
+      "packets": 1024,
+      "events": 1024
+    },
+    {
+      "id": 12,
+      "cycles": 3145,
+      "packets": 1024,
+      "events": 1024
+    },
+    {
+      "id": 13,
+      "cycles": 3145,
+      "packets": 1024,
+      "events": 1024
+    },
+    {
+      "id": 14,
+      "cycles": 3145,
+      "packets": 1024,
+      "events": 1024
+    },
+    {
+      "id": 15,
+      "cycles": 76,
+      "packets": 9,
+      "events": 1
+    },
+    {
+      "id": 16,
+      "cycles": 369,
+      "packets": 186,
+      "events": 24
+    },
+    {
+      "id": 17,
+      "cycles": 1047,
+      "packets": 633,
+      "events": 99
+    },
+    {
+      "id": 18,
+      "cycles": 2101,
+      "packets": 1009,
+      "events": 387
+    },
+    {
+      "id": 19,
+      "cycles": 2837,
+      "packets": 1024,
+      "events": 777
+    },
+    {
+      "id": 20,
+      "cycles": 3133,
+      "packets": 1024,
+      "events": 1013
+    },
+    {
+      "id": 21,
+      "cycles": 3145,
+      "packets": 1024,
+      "events": 1024
+    },
+    {
+      "id": 22,
+      "cycles": 5,
+      "packets": 0,
+      "events": 0
+    },
+    {
+      "id": 23,
+      "cycles": 133,
+      "packets": 15,
+      "events": 2
+    },
+    {
+      "id": 24,
+      "cycles": 360,
+      "packets": 174,
+      "events": 20
+    },
+    {
+      "id": 25,
+      "cycles": 1115,
+      "packets": 654,
+      "events": 112
+    },
+    {
+      "id": 26,
+      "cycles": 2027,
+      "packets": 992,
+      "events": 358
+    },
+    {
+      "id": 27,
+      "cycles": 2806,
+      "packets": 1024,
+      "events": 758
+    },
+    {
+      "id": 28,
+      "cycles": 3129,
+      "packets": 1024,
+      "events": 1010
+    },
+    {
+      "id": 29,
+      "cycles": 3145,
+      "packets": 1024,
+      "events": 1024
+    },
+    {
+      "id": 30,
+      "cycles": 5,
+      "packets": 0,
+      "events": 0
+    },
+    {
+      "id": 31,
+      "cycles": 5,
+      "packets": 0,
+      "events": 0
+    },
+    {
+      "id": 32,
+      "cycles": 301,
+      "packets": 136,
+      "events": 17
+    },
+    {
+      "id": 33,
+      "cycles": 1024,
+      "packets": 608,
+      "events": 98
+    },
+    {
+      "id": 34,
+      "cycles": 2100,
+      "packets": 1009,
+      "events": 384
+    },
+    {
+      "id": 35,
+      "cycles": 2824,
+      "packets": 1024,
+      "events": 765
+    },
+    {
+      "id": 36,
+      "cycles": 3134,
+      "packets": 1024,
+      "events": 1013
+    },
+    {
+      "id": 37,
+      "cycles": 3145,
+      "packets": 1024,
+      "events": 1024
+    },
+    {
+      "id": 38,
+      "cycles": 5,
+      "packets": 0,
+      "events": 0
+    },
+    {
+      "id": 39,
+      "cycles": 97,
+      "packets": 9,
+      "events": 1
+    },
+    {
+      "id": 40,
+      "cycles": 256,
+      "packets": 106,
+      "events": 13
+    },
+    {
+      "id": 41,
+      "cycles": 1113,
+      "packets": 642,
+      "events": 117
+    },
+    {
+      "id": 42,
+      "cycles": 1958,
+      "packets": 987,
+      "events": 332
+    },
+    {
+      "id": 43,
+      "cycles": 2792,
+      "packets": 1024,
+      "events": 755
+    },
+    {
+      "id": 44,
+      "cycles": 3134,
+      "packets": 1024,
+      "events": 1013
+    },
+    {
+      "id": 45,
+      "cycles": 3145,
+      "packets": 1024,
+      "events": 1024
+    },
+    {
+      "id": 46,
+      "cycles": 5,
+      "packets": 0,
+      "events": 0
+    },
+    {
+      "id": 47,
+      "cycles": 109,
+      "packets": 9,
+      "events": 1
+    },
+    {
+      "id": 48,
+      "cycles": 364,
+      "packets": 178,
+      "events": 22
+    },
+    {
+      "id": 49,
+      "cycles": 1025,
+      "packets": 613,
+      "events": 100
+    },
+    {
+      "id": 50,
+      "cycles": 2084,
+      "packets": 1000,
+      "events": 377
+    },
+    {
+      "id": 51,
+      "cycles": 2770,
+      "packets": 1024,
+      "events": 737
+    },
+    {
+      "id": 52,
+      "cycles": 3134,
+      "packets": 1024,
+      "events": 1013
+    },
+    {
+      "id": 53,
+      "cycles": 3145,
+      "packets": 1024,
+      "events": 1024
+    },
+    {
+      "id": 54,
+      "cycles": 5,
+      "packets": 0,
+      "events": 0
+    },
+    {
+      "id": 55,
+      "cycles": 5,
+      "packets": 0,
+      "events": 0
+    },
+    {
+      "id": 56,
+      "cycles": 356,
+      "packets": 174,
+      "events": 22
+    },
+    {
+      "id": 57,
+      "cycles": 1076,
+      "packets": 639,
+      "events": 103
+    },
+    {
+      "id": 58,
+      "cycles": 2036,
+      "packets": 996,
+      "events": 363
+    },
+    {
+      "id": 59,
+      "cycles": 2817,
+      "packets": 1024,
+      "events": 774
+    },
+    {
+      "id": 60,
+      "cycles": 3131,
+      "packets": 1024,
+      "events": 1010
+    },
+    {
+      "id": 61,
+      "cycles": 3145,
+      "packets": 1024,
+      "events": 1024
+    },
+    {
+      "id": 62,
+      "cycles": 5,
+      "packets": 0,
+      "events": 0
+    },
+    {
+      "id": 63,
+      "cycles": 164,
+      "packets": 24,
+      "events": 3
+    },
+    {
+      "id": 64,
+      "cycles": 235,
+      "packets": 90,
+      "events": 10
+    },
+    {
+      "id": 65,
+      "cycles": 1075,
+      "packets": 627,
+      "events": 111
+    },
+    {
+      "id": 66,
+      "cycles": 2040,
+      "packets": 998,
+      "events": 363
+    },
+    {
+      "id": 67,
+      "cycles": 2821,
+      "packets": 1024,
+      "events": 766
+    },
+    {
+      "id": 68,
+      "cycles": 3131,
+      "packets": 1024,
+      "events": 1011
+    },
+    {
+      "id": 69,
+      "cycles": 3145,
+      "packets": 1024,
+      "events": 1024
+    },
+    {
+      "id": 70,
+      "cycles": 5,
+      "packets": 0,
+      "events": 0
+    },
+    {
+      "id": 71,
+      "cycles": 125,
+      "packets": 18,
+      "events": 2
+    },
+    {
+      "id": 72,
+      "cycles": 399,
+      "packets": 205,
+      "events": 25
+    },
+    {
+      "id": 73,
+      "cycles": 1131,
+      "packets": 662,
+      "events": 114
+    },
+    {
+      "id": 74,
+      "cycles": 2083,
+      "packets": 1005,
+      "events": 379
+    },
+    {
+      "id": 75,
+      "cycles": 2783,
+      "packets": 1024,
+      "events": 744
+    },
+    {
+      "id": 76,
+      "cycles": 3129,
+      "packets": 1024,
+      "events": 1009
+    },
+    {
+      "id": 77,
+      "cycles": 3145,
+      "packets": 1024,
+      "events": 1024
+    },
+    {
+      "id": 78,
+      "cycles": 5,
+      "packets": 0,
+      "events": 0
+    },
+    {
+      "id": 79,
+      "cycles": 467,
+      "packets": 185,
+      "events": 82
+    },
+    {
+      "id": 80,
+      "cycles": 458,
+      "packets": 177,
+      "events": 79
+    },
+    {
+      "id": 81,
+      "cycles": 447,
+      "packets": 185,
+      "events": 72
+    },
+    {
+      "id": 82,
+      "cycles": 482,
+      "packets": 194,
+      "events": 77
+    },
+    {
+      "id": 83,
+      "cycles": 495,
+      "packets": 192,
+      "events": 91
+    },
+    {
+      "id": 84,
+      "cycles": 513,
+      "packets": 193,
+      "events": 90
+    },
+    {
+      "id": 85,
+      "cycles": 515,
+      "packets": 201,
+      "events": 92
+    },
+    {
+      "id": 86,
+      "cycles": 543,
+      "packets": 218,
+      "events": 95
+    },
+    {
+      "id": 87,
+      "cycles": 554,
+      "packets": 222,
+      "events": 95
+    },
+    {
+      "id": 88,
+      "cycles": 515,
+      "packets": 206,
+      "events": 85
+    },
+    {
+      "id": 89,
+      "cycles": 264,
+      "packets": 90,
+      "events": 24
+    },
+    {
+      "id": 90,
+      "cycles": 262,
+      "packets": 80,
+      "events": 23
+    },
+    {
+      "id": 91,
+      "cycles": 263,
+      "packets": 87,
+      "events": 26
+    },
+    {
+      "id": 92,
+      "cycles": 250,
+      "packets": 81,
+      "events": 22
+    },
+    {
+      "id": 93,
+      "cycles": 256,
+      "packets": 84,
+      "events": 24
+    },
+    {
+      "id": 94,
+      "cycles": 268,
+      "packets": 79,
+      "events": 28
+    },
+    {
+      "id": 95,
+      "cycles": 266,
+      "packets": 81,
+      "events": 24
+    },
+    {
+      "id": 96,
+      "cycles": 265,
+      "packets": 80,
+      "events": 24
+    },
+    {
+      "id": 97,
+      "cycles": 280,
+      "packets": 82,
+      "events": 30
+    },
+    {
+      "id": 98,
+      "cycles": 287,
+      "packets": 86,
+      "events": 33
+    }
+  ],
+  "channels": [],
+  "source_sha256": {
+    "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\ncars_frontend_validation\\conv_modular_equivalence_tb.sv": "3503d3eb256e1717756289325b6505089b80adbca44d2e3124c0c390d70ca833",
+    "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\shared_event_controller.sv": "05320b2c305351aec10eb355aa5ff3130f9e3b043436a0f400ded6a6e44a2057",
+    "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\conv_channel_pe.sv": "2da6e220d903a4673fb122f08239b6a8fbc9fe133482adb866e468976bd72204",
+    "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_driven_conv_top.sv": "99fdfd40e0745c879d229536becbdef36025a9e43b69516eb10bbc5f7e7d2943",
+    "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_driven_conv_pe_onoff_4ch_9cycle.sv": "f47b6a3df06c47b34a200df57f39bcd1c181f6695cc25e1f3da45a24872c413e",
+    "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\ncars_conv_maxpool_current.sv": "f8aac4dc4f37647b947a63d63212e6f3f8e6ae49af447f62ec68676a16dbec5f",
+    "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\sparse_signed_maxpool2x2_4ch.sv": "f9b13ae2871023e9cafb3094631ead900fde46a9f09cfb9fe4c955819ebd5692",
+    "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\conv_current_pingpong_buffer_4ch.sv": "234e8f0dc87426840bf11cd7eb9a3373e16f597765704de57c2418a7c3816e97",
+    "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\simple_dual_port_ram.v": "4f244adefb6e97008c5af76f03ad9ebc7bdc3488718598dd23c17e738cf59e09",
+    "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\spike_event_scanner.v": "25ccc415ef2ea40f4e86b8a0901b31e6bb9170efa860c5f774df6f4cec62a8a1",
+    "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\bitmap_to_addr_stream.v": "0bea29876e3127c7170bfcd64d06e4fcaadb694031d5bdb4d12e59ea3a7fd10c",
+    "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\event_conv_modular\\verification\\reference\\event_driven_conv_pe_onoff_4ch.sv": "93316b8ff7ebee840de4bfe3faa745416ca70ddb6839d8d8e38290265f628e3d"
+  },
+  "log": "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\ncars_frontend_validation\\vectors\\defaults\\equivalence_0_modelsim.log"
+}

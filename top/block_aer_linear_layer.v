@@ -8,7 +8,8 @@ module block_aer_linear_layer #(
     parameter P_BRAM_DATA_WIDTH = 64,
     parameter P_BRAM_ADDR_WIDTH = $clog2(P_NUM_INPUT_EVENTS / (P_BRAM_DATA_WIDTH / P_WEIGHT_BIT_WIDTH)),
     parameter P_BRAM_READ_LATENCY = 2,
-    parameter P_NUM_OUTPUT_NEURONS = 10
+    parameter P_NUM_OUTPUT_NEURONS = 10,
+    parameter P_USE_NCARS_WEIGHTS = 0
 ) (
     input wire clk,
     input wire rst_n,
@@ -163,7 +164,12 @@ module block_aer_linear_layer #(
      */
     generate
         for (n_idx = 0; n_idx < P_NUM_OUTPUT_NEURONS; n_idx = n_idx + 1) begin : gen_weight_brams
-            if (n_idx == 0) begin : gen_bram_0
+            if (P_USE_NCARS_WEIGHTS && n_idx==0) begin : gen_ncars_bram_0
+                // Vivado Block Memory Generator，64位×256，COE初始化，读延迟2拍。
+                ncars_fc_weights_0 u_bram (.clka(clk),.ena(bram_ena_w),.addra(bram_addr_w),.douta(bram_dout_wires[n_idx]));
+            end else if (P_USE_NCARS_WEIGHTS && n_idx==1) begin : gen_ncars_bram_1
+                ncars_fc_weights_1 u_bram (.clka(clk),.ena(bram_ena_w),.addra(bram_addr_w),.douta(bram_dout_wires[n_idx]));
+            end else if (n_idx == 0) begin : gen_bram_0
                 weights_0 u_bram_neuron_0 (.clka(clk), .ena(bram_ena_w), .addra(bram_addr_w), .douta(bram_dout_wires[n_idx]));
             end else if (n_idx == 1) begin : gen_bram_1
                 weights_1 u_bram_neuron_1 (.clka(clk), .ena(bram_ena_w), .addra(bram_addr_w), .douta(bram_dout_wires[n_idx]));

@@ -9,6 +9,9 @@ module conv_lif_sparse_core #(
     parameter P_PADDING                     = 1,
     parameter P_NEURON_VALUE_TOTAL_BITS     = 26,
     parameter P_NEURON_VALUE_FRAC_BITS      = 12,
+    // 发放阈值默认0.25，与稀疏跳过阈值1/32相互独立。
+    parameter signed [P_NEURON_VALUE_TOTAL_BITS-1:0] P_V_THRESHOLD_FIXED =
+        (1 << (P_NEURON_VALUE_FRAC_BITS - 2)),
     parameter P_SKIP_THRESHOLD_SHIFT        = 5,
     parameter P_USE_CURRENT_RAM_INPUT       = 0
 ) (
@@ -59,7 +62,7 @@ module conv_lif_sparse_core #(
     localparam BRAM_READ_LATENCY = 1;
 
     localparam signed [P_NEURON_VALUE_TOTAL_BITS-1:0] LP_V_THRESHOLD_FIXED =
-        (1'b1 << P_NEURON_VALUE_FRAC_BITS);
+        P_V_THRESHOLD_FIXED;
     localparam signed [P_NEURON_VALUE_TOTAL_BITS-1:0] LP_V_RESET_FIXED =
         {P_NEURON_VALUE_TOTAL_BITS{1'b0}};
     localparam signed [P_NEURON_VALUE_TOTAL_BITS-1:0] LP_SKIP_THRESHOLD_FIXED =

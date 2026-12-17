@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-10",
+  "checkpoint": "D:\\Desktop\\python\\DSEC\\experiments\\ncars_single_conv_maxpool4\\runs\\seed2026\\checkpoint_epoch80.pth",
+  "source": "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\ncars_conv_maxpool_current.sv",
+  "source_sha256": "f8aac4dc4f37647b947a63d63212e6f3f8e6ae49af447f62ec68676a16dbec5f",
+  "checkpoint_sha256": "558d2bf9f11728dbc0be8579891cc11b4993883a508c0473af9591595e0415a6",
+  "weight_shape": [
+    4,
+    2,
+    3,
+    3
+  ],
+  "weights_checked": 72,
+  "default_weights_match_checkpoint": true,
+  "elaboration_verified_without_weight_overrides": true,
+  "quantization": "round-to-even and saturate signed Q4.12"
+}

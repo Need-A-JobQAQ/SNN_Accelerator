@@ -1,0 +1,9 @@
+{
+  "test": "legacy_fc",
+  "engine": "iverilog",
+  "passed": true,
+  "source_sha256": {
+    "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\tb\\GPT\\GPT_block_aer_linear_layer_tb.v": "147e49c058600dae2f3a0a477a6bce4f5abe647d6e1342922ea3175f5754e277",
+    "D:\\Me\\study\\Accelerator\\B shoucuo\\snn_verilog\\snn\\top\\block_aer_linear_layer.v": "ba33990da6d02a6fa5723a5d3248d5fc7fbdf799f0e0f0a2aa9ef37dd2cbe8d4"
+  }
+}

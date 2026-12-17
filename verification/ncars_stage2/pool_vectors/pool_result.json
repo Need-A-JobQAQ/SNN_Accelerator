@@ -1,0 +1,30 @@
+{
+  "summary": {
+    "pool_frames": 40,
+    "flush_frames": 1,
+    "writes": 14510,
+    "output_stalls": 13083,
+    "input_stalls": 16873,
+    "zero_reads": 27474,
+    "negative_reads": 453
+  },
+  "frames": [],
+  "source_sha256": {
+    "ncars_conv_maxpool_current.sv": "0c4aed53490a86ade30e36f0959070ee11b01d3327e3b1a2d302f26205e34ca2",
+    "event_driven_conv_pe_onoff_4ch.sv": "93316b8ff7ebee840de4bfe3faa745416ca70ddb6839d8d8e38290265f628e3d",
+    "event_driven_conv_pe_onoff_4ch_9cycle.sv": "f47b6a3df06c47b34a200df57f39bcd1c181f6695cc25e1f3da45a24872c413e",
+    "sparse_signed_maxpool2x2_4ch.sv": "f9b13ae2871023e9cafb3094631ead900fde46a9f09cfb9fe4c955819ebd5692",
+    "conv_current_pingpong_buffer_4ch.sv": "234e8f0dc87426840bf11cd7eb9a3373e16f597765704de57c2418a7c3816e97",
+    "simple_dual_port_ram.v": "4f244adefb6e97008c5af76f03ad9ebc7bdc3488718598dd23c17e738cf59e09",
+    "spike_event_scanner.v": "25ccc415ef2ea40f4e86b8a0901b31e6bb9170efa860c5f774df6f4cec62a8a1",
+    "bitmap_to_addr_stream.v": "0bea29876e3127c7170bfcd64d06e4fcaadb694031d5bdb4d12e59ea3a7fd10c",
+    "sparse_maxpool_current_tb.sv": "bc36d60d7bca09ba213e90033968d29a87dc1454606e42b54d66790c0fb47554",
+    "check_bank_tasks.vh": "4cff4669e7dd9eca084e09ce178aa76ef1b4e7a48b0ef7a04db9b1e5e16adb3d"
+  },
+  "vector_sha256": {
+    "addr.mem": "ad71e34743bd0e551dc4fdb441f826ae487c59a9f890714362cafaa4e59f147f",
+    "count.mem": "db991a41dc901bcc1918493c33e06ae0cd22767bc9fc5b31a9ce11a68dd748ef",
+    "data.mem": "ad0fde8fbc03cb9047eab86a22a9932bacb2d84bb37f8930d3c8f4c091808e59",
+    "golden_pool.mem": "345ccd98fb44fa2b3e806b02c47fb727016408ddda333d9f8b91ade54dacd774"
+  }
+}

@@ -96,3 +96,7 @@ D:\Desktop\秋招简历\秋招资料\event_driven_conv_pe_onoff_9cycle.v
 ```
 
 其SHA256与工程中的9拍双极性版一致。原 `event_driven_conv_pe.v` 仍保留。原优化版和原9拍版在本轮修改前后的源码内容逐字一致。
+
+## 2026-11-10 生产目录清理
+
+本报告记录的第一阶段两个单输出PE现移至top/event_conv_modular/verification/reference，源码内容未改。ncars_onoff_verify.py已更新引用。正式前端使用模块化四通道顶层；本阶段文件仅保留为回归对照，不加入生产综合列表。
